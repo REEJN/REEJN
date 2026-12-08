@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 224" width="100%" role="img" aria-label="LEDGER APP - Account-based productivity dashboard uniting notes, to-do lists, files, folders, and study schedules in one clean interface.">
+  <style>
+    @keyframes dotPulse { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.25; } }
+    @keyframes arrowSlide { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+    .dot { animation: dotPulse 1.4s steps(1, end) infinite; }
+    .arr { animation: arrowSlide 1.4s steps(2, end) infinite; }
+  </style>
+  <rect width="580" height="224" fill="#000000"/>
+  <rect x="1" y="1" width="578" height="222" fill="#070707" stroke="#242424" stroke-width="1"/>
+  <path d="M1 9V1H9 M571 1H579V9 M1 215V223H9 M571 223H579V215" fill="none" stroke="#FFFFFF" stroke-width="2" shape-rendering="crispEdges"/>
+
+  <!-- Card Header Bar -->
+  <rect x="2" y="2" width="576" height="32" fill="#0B0B0D"/>
+  <line x1="2" y1="34" x2="578" y2="34" stroke="#242424" stroke-width="1"/>
+  <rect x="16" y="14" width="7" height="7" fill="#00FF88" class="dot" shape-rendering="crispEdges"/>
+  <text x="32" y="22" fill="#A1A1AA" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4">PRJ_04 // PRODUCTIVITY WEB APP</text>
+  <text x="562" y="22" fill="#E4E4E7" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" text-anchor="end" letter-spacing="1">WEB APP</text>
+
+  <!-- Icon Box & Pixel Title -->
+  <rect x="20" y="50" width="48" height="44" fill="#0D0D0D" stroke="#3A3A3A" stroke-width="1" shape-rendering="crispEdges"/>
+  <path d="M26 58h36v3.6h-36zM26 61.6h3.6v3.6h-3.6zM40.4 61.6h3.6v3.6h-3.6zM58.4 61.6h3.6v3.6h-3.6zM26 65.2h3.6v3.6h-3.6zM33.2 65.2h3.6v3.6h-3.6zM40.4 65.2h3.6v3.6h-3.6zM47.6 65.2h7.2v3.6h-7.2zM58.4 65.2h3.6v3.6h-3.6zM26 68.8h36v3.6h-36zM26 72.4h3.6v3.6h-3.6zM40.4 72.4h3.6v3.6h-3.6zM58.4 72.4h3.6v3.6h-3.6zM26 76h3.6v3.6h-3.6zM33.2 76h3.6v3.6h-3.6zM40.4 76h3.6v3.6h-3.6zM47.6 76h7.2v3.6h-7.2zM58.4 76h3.6v3.6h-3.6zM26 79.6h36v3.6h-36z" fill="#00FF88" shape-rendering="crispEdges"/>
+  <path d="M80 58h3.6v3.6h-3.6zM80 61.6h3.6v3.6h-3.6zM80 65.2h3.6v3.6h-3.6zM80 68.8h3.6v3.6h-3.6zM80 72.4h3.6v3.6h-3.6zM80 76h3.6v3.6h-3.6zM80 79.6h18v3.6h-18zM103.4 58h18v3.6h-18zM103.4 61.6h3.6v3.6h-3.6zM103.4 65.2h3.6v3.6h-3.6zM103.4 68.8h14.4v3.6h-14.4zM103.4 72.4h3.6v3.6h-3.6zM103.4 76h3.6v3.6h-3.6zM103.4 79.6h18v3.6h-18zM126.8 58h14.4v3.6h-14.4zM126.8 61.6h3.6v3.6h-3.6zM141.2 61.6h3.6v3.6h-3.6zM126.8 65.2h3.6v3.6h-3.6zM141.2 65.2h3.6v3.6h-3.6zM126.8 68.8h3.6v3.6h-3.6zM141.2 68.8h3.6v3.6h-3.6zM126.8 72.4h3.6v3.6h-3.6zM141.2 72.4h3.6v3.6h-3.6zM126.8 76h3.6v3.6h-3.6zM141.2 76h3.6v3.6h-3.6zM126.8 79.6h14.4v3.6h-14.4zM153.8 58h14.4v3.6h-14.4zM150.2 61.6h3.6v3.6h-3.6zM150.2 65.2h3.6v3.6h-3.6zM150.2 68.8h3.6v3.6h-3.6zM157.4 68.8h10.8v3.6h-10.8zM150.2 72.4h3.6v3.6h-3.6zM164.6 72.4h3.6v3.6h-3.6zM150.2 76h3.6v3.6h-3.6zM164.6 76h3.6v3.6h-3.6zM153.8 79.6h14.4v3.6h-14.4zM173.6 58h18v3.6h-18zM173.6 61.6h3.6v3.6h-3.6zM173.6 65.2h3.6v3.6h-3.6zM173.6 68.8h14.4v3.6h-14.4zM173.6 72.4h3.6v3.6h-3.6zM173.6 76h3.6v3.6h-3.6zM173.6 79.6h18v3.6h-18zM197 58h14.4v3.6h-14.4zM197 61.6h3.6v3.6h-3.6zM211.4 61.6h3.6v3.6h-3.6zM197 65.2h3.6v3.6h-3.6zM211.4 65.2h3.6v3.6h-3.6zM197 68.8h14.4v3.6h-14.4zM197 72.4h3.6v3.6h-3.6zM204.2 72.4h3.6v3.6h-3.6zM197 76h3.6v3.6h-3.6zM207.8 76h3.6v3.6h-3.6zM197 79.6h3.6v3.6h-3.6zM211.4 79.6h3.6v3.6h-3.6zM240.2 58h10.8v3.6h-10.8zM236.6 61.6h3.6v3.6h-3.6zM251 61.6h3.6v3.6h-3.6zM236.6 65.2h3.6v3.6h-3.6zM251 65.2h3.6v3.6h-3.6zM236.6 68.8h18v3.6h-18zM236.6 72.4h3.6v3.6h-3.6zM251 72.4h3.6v3.6h-3.6zM236.6 76h3.6v3.6h-3.6zM251 76h3.6v3.6h-3.6zM236.6 79.6h3.6v3.6h-3.6zM251 79.6h3.6v3.6h-3.6zM260 58h14.4v3.6h-14.4zM260 61.6h3.6v3.6h-3.6zM274.4 61.6h3.6v3.6h-3.6zM260 65.2h3.6v3.6h-3.6zM274.4 65.2h3.6v3.6h-3.6zM260 68.8h14.4v3.6h-14.4zM260 72.4h3.6v3.6h-3.6zM260 76h3.6v3.6h-3.6zM260 79.6h3.6v3.6h-3.6zM283.4 58h14.4v3.6h-14.4zM283.4 61.6h3.6v3.6h-3.6zM297.8 61.6h3.6v3.6h-3.6zM283.4 65.2h3.6v3.6h-3.6zM297.8 65.2h3.6v3.6h-3.6zM283.4 68.8h14.4v3.6h-14.4zM283.4 72.4h3.6v3.6h-3.6zM283.4 76h3.6v3.6h-3.6zM283.4 79.6h3.6v3.6h-3.6z" fill="#FFFFFF" shape-rendering="crispEdges"/>
+  <text x="80" y="98" fill="#A1A1AA" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.1">NOTION-INSPIRED PERSONAL WORKSPACE</text>
+
+  <!-- Crisp Modern Description -->
+  <text x="22" y="132" fill="#E4E4E7" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Account-based productivity dashboard uniting notes, to-do lists,</text>
+  <text x="22" y="153" fill="#A1A1AA" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">files, folders, and study schedules in one clean interface.</text>
+
+  <!-- Flat Square Tags + Animated Arrow -->
+  <rect x="22" y="176" width="100" height="24" fill="#0D0D0D" stroke="#00FF88" stroke-width="1" shape-rendering="crispEdges"/><text x="72.0" y="192" fill="#00FF88" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="0.8">TYPESCRIPT</text><rect x="130" y="176" width="100" height="24" fill="#0D0D0D" stroke="#3A3A3A" stroke-width="1" shape-rendering="crispEdges"/><text x="180.0" y="192" fill="#FFFFFF" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="0.8">FULL-STACK</text><rect x="238" y="176" width="44" height="24" fill="#0D0D0D" stroke="#3A3A3A" stroke-width="1" shape-rendering="crispEdges"/><text x="260.0" y="192" fill="#FFFFFF" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="0.8">CSS</text>
+  <g class="arr">
+    <text x="558" y="192" fill="#FFFFFF" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" text-anchor="end">REPO -&gt;</text>
+  </g>
+</svg>

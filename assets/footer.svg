@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 148" width="100%" role="img" aria-label="Let's build next - open to opportunities">
+  <style>
+    @keyframes cur { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes runner { 0% { transform: translateX(0); } 100% { transform: translateX(1136px); } }
+    .cur { animation: cur 1s steps(1, end) infinite; }
+    .run { animation: runner 4.5s steps(48, end) infinite; }
+  </style>
+  <rect width="1200" height="148" fill="#000000"/>
+  <rect x="1" y="1" width="1198" height="146" fill="#070707" stroke="#242424" stroke-width="1"/>
+  <path d="M1 11V1H11 M1189 1H1199V11 M1 137V147H11 M1189 147H1199V137" fill="none" stroke="#FFFFFF" stroke-width="2" shape-rendering="crispEdges"/>
+
+  <path d="M34 34h4.5v4.5h-4.5zM34 38.5h4.5v4.5h-4.5zM34 43h4.5v4.5h-4.5zM34 47.5h4.5v4.5h-4.5zM34 52h4.5v4.5h-4.5zM34 56.5h4.5v4.5h-4.5zM34 61h22.5v4.5h-22.5zM63.25 34h22.5v4.5h-22.5zM63.25 38.5h4.5v4.5h-4.5zM63.25 43h4.5v4.5h-4.5zM63.25 47.5h18v4.5h-18zM63.25 52h4.5v4.5h-4.5zM63.25 56.5h4.5v4.5h-4.5zM63.25 61h22.5v4.5h-22.5zM92.5 34h22.5v4.5h-22.5zM101.5 38.5h4.5v4.5h-4.5zM101.5 43h4.5v4.5h-4.5zM101.5 47.5h4.5v4.5h-4.5zM101.5 52h4.5v4.5h-4.5zM101.5 56.5h4.5v4.5h-4.5zM101.5 61h4.5v4.5h-4.5zM126.25 34h4.5v4.5h-4.5zM126.25 38.5h4.5v4.5h-4.5zM121.75 43h4.5v4.5h-4.5zM146.5 34h18v4.5h-18zM142 38.5h4.5v4.5h-4.5zM142 43h4.5v4.5h-4.5zM146.5 47.5h13.5v4.5h-13.5zM160 52h4.5v4.5h-4.5zM160 56.5h4.5v4.5h-4.5zM142 61h18v4.5h-18zM191.5 34h18v4.5h-18zM191.5 38.5h4.5v4.5h-4.5zM209.5 38.5h4.5v4.5h-4.5zM191.5 43h4.5v4.5h-4.5zM209.5 43h4.5v4.5h-4.5zM191.5 47.5h18v4.5h-18zM191.5 52h4.5v4.5h-4.5zM209.5 52h4.5v4.5h-4.5zM191.5 56.5h4.5v4.5h-4.5zM209.5 56.5h4.5v4.5h-4.5zM191.5 61h18v4.5h-18zM220.75 34h4.5v4.5h-4.5zM238.75 34h4.5v4.5h-4.5zM220.75 38.5h4.5v4.5h-4.5zM238.75 38.5h4.5v4.5h-4.5zM220.75 43h4.5v4.5h-4.5zM238.75 43h4.5v4.5h-4.5zM220.75 47.5h4.5v4.5h-4.5zM238.75 47.5h4.5v4.5h-4.5zM220.75 52h4.5v4.5h-4.5zM238.75 52h4.5v4.5h-4.5zM220.75 56.5h4.5v4.5h-4.5zM238.75 56.5h4.5v4.5h-4.5zM225.25 61h13.5v4.5h-13.5zM250 34h22.5v4.5h-22.5zM259 38.5h4.5v4.5h-4.5zM259 43h4.5v4.5h-4.5zM259 47.5h4.5v4.5h-4.5zM259 52h4.5v4.5h-4.5zM259 56.5h4.5v4.5h-4.5zM250 61h22.5v4.5h-22.5zM279.25 34h4.5v4.5h-4.5zM279.25 38.5h4.5v4.5h-4.5zM279.25 43h4.5v4.5h-4.5zM279.25 47.5h4.5v4.5h-4.5zM279.25 52h4.5v4.5h-4.5zM279.25 56.5h4.5v4.5h-4.5zM279.25 61h22.5v4.5h-22.5zM308.5 34h18v4.5h-18zM308.5 38.5h4.5v4.5h-4.5zM326.5 38.5h4.5v4.5h-4.5zM308.5 43h4.5v4.5h-4.5zM326.5 43h4.5v4.5h-4.5zM308.5 47.5h4.5v4.5h-4.5zM326.5 47.5h4.5v4.5h-4.5zM308.5 52h4.5v4.5h-4.5zM326.5 52h4.5v4.5h-4.5zM308.5 56.5h4.5v4.5h-4.5zM326.5 56.5h4.5v4.5h-4.5zM308.5 61h18v4.5h-18zM358 34h4.5v4.5h-4.5zM376 34h4.5v4.5h-4.5zM358 38.5h9v4.5h-9zM376 38.5h4.5v4.5h-4.5zM358 43h4.5v4.5h-4.5zM367 43h4.5v4.5h-4.5zM376 43h4.5v4.5h-4.5zM358 47.5h4.5v4.5h-4.5zM371.5 47.5h9v4.5h-9zM358 52h4.5v4.5h-4.5zM376 52h4.5v4.5h-4.5zM358 56.5h4.5v4.5h-4.5zM376 56.5h4.5v4.5h-4.5zM358 61h4.5v4.5h-4.5zM376 61h4.5v4.5h-4.5zM387.25 34h22.5v4.5h-22.5zM387.25 38.5h4.5v4.5h-4.5zM387.25 43h4.5v4.5h-4.5zM387.25 47.5h18v4.5h-18zM387.25 52h4.5v4.5h-4.5zM387.25 56.5h4.5v4.5h-4.5zM387.25 61h22.5v4.5h-22.5zM416.5 34h4.5v4.5h-4.5zM434.5 34h4.5v4.5h-4.5zM416.5 38.5h4.5v4.5h-4.5zM434.5 38.5h4.5v4.5h-4.5zM421 43h4.5v4.5h-4.5zM430 43h4.5v4.5h-4.5zM425.5 47.5h4.5v4.5h-4.5zM421 52h4.5v4.5h-4.5zM430 52h4.5v4.5h-4.5zM416.5 56.5h4.5v4.5h-4.5zM434.5 56.5h4.5v4.5h-4.5zM416.5 61h4.5v4.5h-4.5zM434.5 61h4.5v4.5h-4.5zM445.75 34h22.5v4.5h-22.5zM454.75 38.5h4.5v4.5h-4.5zM454.75 43h4.5v4.5h-4.5zM454.75 47.5h4.5v4.5h-4.5zM454.75 52h4.5v4.5h-4.5zM454.75 56.5h4.5v4.5h-4.5zM454.75 61h4.5v4.5h-4.5z" fill="#FFFFFF" shape-rendering="crispEdges"/>
+  <rect x="480.25" y="34" width="12" height="31.5" fill="#00FF88" class="cur" shape-rendering="crispEdges"/>
+
+  <text x="34" y="96" fill="#E4E4E7" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">Open to Frontend, Full-Stack, AI Tooling, and Embedded Systems engineering work.</text>
+  <text x="1166" y="54" fill="#00FF88" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" text-anchor="end" letter-spacing="1.4">REEJN.DEV // PH</text>
+  <text x="1166" y="96" fill="#A1A1AA" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" text-anchor="end" letter-spacing="1.2">ALWAYS LEARNING · ALWAYS BUILDING</text>
+
+  <!-- Bottom Pixel Runner Track -->
+  <line x1="16" y1="126" x2="1184" y2="126" stroke="#242424" stroke-width="2"/>
+  <g class="run">
+    <rect x="16" y="123" width="32" height="6" fill="#00FF88" shape-rendering="crispEdges"/>
+    <rect x="52" y="124" width="8" height="4" fill="#FFFFFF" shape-rendering="crispEdges"/>
+  </g>
+</svg>

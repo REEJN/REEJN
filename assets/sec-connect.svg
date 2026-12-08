@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="100%" role="img" aria-label="05 // CONNECT">
+  <style>
+    @keyframes scanBar {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(1168px); }
+    }
+    @keyframes pulseSq {
+      0%, 49%  { opacity: 1; }
+      50%, 100% { opacity: 0.2; }
+    }
+    .scan-dot { animation: scanBar 5.5s steps(60, end) infinite; }
+    .pulse-sq { animation: pulseSq 1.2s steps(1, end) infinite; }
+  </style>
+  <rect width="1200" height="56" fill="#000000"/>
+  <rect x="0" y="10" width="6" height="32" fill="#00FF88" shape-rendering="crispEdges"/>
+  <path d="M25 16h9v3h-9zM22 19h3v3h-3zM34 19h3v3h-3zM22 22h3v3h-3zM31 22h6v3h-6zM22 25h3v3h-3zM28 25h3v3h-3zM34 25h3v3h-3zM22 28h6v3h-6zM34 28h3v3h-3zM22 31h3v3h-3zM34 31h3v3h-3zM25 34h9v3h-9zM41.2 16h15v3h-15zM41.2 19h3v3h-3zM41.2 22h12v3h-12zM53.2 25h3v3h-3zM53.2 28h3v3h-3zM41.2 31h3v3h-3zM53.2 31h3v3h-3zM44.2 34h9v3h-9z" fill="#00FF88" shape-rendering="crispEdges"/>
+  <path d="M88.2 16h3v3h-3zM85.2 19h3v3h-3zM85.2 22h3v3h-3zM82.2 25h3v3h-3zM79.2 28h3v3h-3zM79.2 31h3v3h-3zM76.2 34h3v3h-3zM107.7 16h3v3h-3zM104.7 19h3v3h-3zM104.7 22h3v3h-3zM101.7 25h3v3h-3zM98.7 28h3v3h-3zM98.7 31h3v3h-3zM95.7 34h3v3h-3zM131.7 16h12v3h-12zM128.7 19h3v3h-3zM128.7 22h3v3h-3zM128.7 25h3v3h-3zM128.7 28h3v3h-3zM128.7 31h3v3h-3zM131.7 34h12v3h-12zM151.2 16h9v3h-9zM148.2 19h3v3h-3zM160.2 19h3v3h-3zM148.2 22h3v3h-3zM160.2 22h3v3h-3zM148.2 25h3v3h-3zM160.2 25h3v3h-3zM148.2 28h3v3h-3zM160.2 28h3v3h-3zM148.2 31h3v3h-3zM160.2 31h3v3h-3zM151.2 34h9v3h-9zM167.7 16h3v3h-3zM179.7 16h3v3h-3zM167.7 19h6v3h-6zM179.7 19h3v3h-3zM167.7 22h3v3h-3zM173.7 22h3v3h-3zM179.7 22h3v3h-3zM167.7 25h3v3h-3zM176.7 25h6v3h-6zM167.7 28h3v3h-3zM179.7 28h3v3h-3zM167.7 31h3v3h-3zM179.7 31h3v3h-3zM167.7 34h3v3h-3zM179.7 34h3v3h-3zM187.2 16h3v3h-3zM199.2 16h3v3h-3zM187.2 19h6v3h-6zM199.2 19h3v3h-3zM187.2 22h3v3h-3zM193.2 22h3v3h-3zM199.2 22h3v3h-3zM187.2 25h3v3h-3zM196.2 25h6v3h-6zM187.2 28h3v3h-3zM199.2 28h3v3h-3zM187.2 31h3v3h-3zM199.2 31h3v3h-3zM187.2 34h3v3h-3zM199.2 34h3v3h-3zM206.7 16h15v3h-15zM206.7 19h3v3h-3zM206.7 22h3v3h-3zM206.7 25h12v3h-12zM206.7 28h3v3h-3zM206.7 31h3v3h-3zM206.7 34h15v3h-15zM229.2 16h12v3h-12zM226.2 19h3v3h-3zM226.2 22h3v3h-3zM226.2 25h3v3h-3zM226.2 28h3v3h-3zM226.2 31h3v3h-3zM229.2 34h12v3h-12zM245.7 16h15v3h-15zM251.7 19h3v3h-3zM251.7 22h3v3h-3zM251.7 25h3v3h-3zM251.7 28h3v3h-3zM251.7 31h3v3h-3zM251.7 34h3v3h-3z" fill="#FFFFFF" shape-rendering="crispEdges"/>
+  <text x="1162" y="31" fill="#A1A1AA" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6" text-anchor="end">OPEN TO WORK</text>
+  <rect x="1174" y="22" width="8" height="8" fill="#00FF88" class="pulse-sq" shape-rendering="crispEdges"/>
+  <line x1="0" y1="52" x2="1200" y2="52" stroke="#242424" stroke-width="2"/>
+  <rect x="0" y="51" width="32" height="3" fill="#00FF88" class="scan-dot" shape-rendering="crispEdges"/>
+</svg>

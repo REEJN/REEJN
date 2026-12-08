@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 224" width="100%" role="img" aria-label="SERVERLAB - Interactive sysadmin simulator from Ventoy USB &amp; BIOS setup through AD forest creation, OU/user provisioning &amp; file shares.">
+  <style>
+    @keyframes dotPulse { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.25; } }
+    @keyframes arrowSlide { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+    .dot { animation: dotPulse 1.4s steps(1, end) infinite; }
+    .arr { animation: arrowSlide 1.4s steps(2, end) infinite; }
+  </style>
+  <rect width="580" height="224" fill="#000000"/>
+  <rect x="1" y="1" width="578" height="222" fill="#070707" stroke="#242424" stroke-width="1"/>
+  <path d="M1 9V1H9 M571 1H579V9 M1 215V223H9 M571 223H579V215" fill="none" stroke="#FFFFFF" stroke-width="2" shape-rendering="crispEdges"/>
+
+  <!-- Card Header Bar -->
+  <rect x="2" y="2" width="576" height="32" fill="#0B0B0D"/>
+  <line x1="2" y1="34" x2="578" y2="34" stroke="#242424" stroke-width="1"/>
+  <rect x="16" y="14" width="7" height="7" fill="#00FF88" class="dot" shape-rendering="crispEdges"/>
+  <text x="32" y="22" fill="#A1A1AA" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4">PRJ_02 // INTERACTIVE SIMULATION</text>
+  <text x="562" y="22" fill="#E4E4E7" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" text-anchor="end" letter-spacing="1">V1.1.0</text>
+
+  <!-- Icon Box & Pixel Title -->
+  <rect x="20" y="50" width="48" height="44" fill="#0D0D0D" stroke="#3A3A3A" stroke-width="1" shape-rendering="crispEdges"/>
+  <path d="M26 58h36v3.6h-36zM26 61.6h3.6v3.6h-3.6zM51.2 61.6h3.6v3.6h-3.6zM58.4 61.6h3.6v3.6h-3.6zM26 65.2h36v3.6h-36zM26 68.8h3.6v3.6h-3.6zM51.2 68.8h3.6v3.6h-3.6zM58.4 68.8h3.6v3.6h-3.6zM26 72.4h36v3.6h-36zM26 76h3.6v3.6h-3.6zM51.2 76h3.6v3.6h-3.6zM58.4 76h3.6v3.6h-3.6zM26 79.6h36v3.6h-36z" fill="#00FF88" shape-rendering="crispEdges"/>
+  <path d="M83.6 58h14.4v3.6h-14.4zM80 61.6h3.6v3.6h-3.6zM80 65.2h3.6v3.6h-3.6zM83.6 68.8h10.8v3.6h-10.8zM94.4 72.4h3.6v3.6h-3.6zM94.4 76h3.6v3.6h-3.6zM80 79.6h14.4v3.6h-14.4zM103.4 58h18v3.6h-18zM103.4 61.6h3.6v3.6h-3.6zM103.4 65.2h3.6v3.6h-3.6zM103.4 68.8h14.4v3.6h-14.4zM103.4 72.4h3.6v3.6h-3.6zM103.4 76h3.6v3.6h-3.6zM103.4 79.6h18v3.6h-18zM126.8 58h14.4v3.6h-14.4zM126.8 61.6h3.6v3.6h-3.6zM141.2 61.6h3.6v3.6h-3.6zM126.8 65.2h3.6v3.6h-3.6zM141.2 65.2h3.6v3.6h-3.6zM126.8 68.8h14.4v3.6h-14.4zM126.8 72.4h3.6v3.6h-3.6zM134 72.4h3.6v3.6h-3.6zM126.8 76h3.6v3.6h-3.6zM137.6 76h3.6v3.6h-3.6zM126.8 79.6h3.6v3.6h-3.6zM141.2 79.6h3.6v3.6h-3.6zM150.2 58h3.6v3.6h-3.6zM164.6 58h3.6v3.6h-3.6zM150.2 61.6h3.6v3.6h-3.6zM164.6 61.6h3.6v3.6h-3.6zM150.2 65.2h3.6v3.6h-3.6zM164.6 65.2h3.6v3.6h-3.6zM150.2 68.8h3.6v3.6h-3.6zM164.6 68.8h3.6v3.6h-3.6zM150.2 72.4h3.6v3.6h-3.6zM164.6 72.4h3.6v3.6h-3.6zM153.8 76h3.6v3.6h-3.6zM161 76h3.6v3.6h-3.6zM157.4 79.6h3.6v3.6h-3.6zM173.6 58h18v3.6h-18zM173.6 61.6h3.6v3.6h-3.6zM173.6 65.2h3.6v3.6h-3.6zM173.6 68.8h14.4v3.6h-14.4zM173.6 72.4h3.6v3.6h-3.6zM173.6 76h3.6v3.6h-3.6zM173.6 79.6h18v3.6h-18zM197 58h14.4v3.6h-14.4zM197 61.6h3.6v3.6h-3.6zM211.4 61.6h3.6v3.6h-3.6zM197 65.2h3.6v3.6h-3.6zM211.4 65.2h3.6v3.6h-3.6zM197 68.8h14.4v3.6h-14.4zM197 72.4h3.6v3.6h-3.6zM204.2 72.4h3.6v3.6h-3.6zM197 76h3.6v3.6h-3.6zM207.8 76h3.6v3.6h-3.6zM197 79.6h3.6v3.6h-3.6zM211.4 79.6h3.6v3.6h-3.6zM220.4 58h3.6v3.6h-3.6zM220.4 61.6h3.6v3.6h-3.6zM220.4 65.2h3.6v3.6h-3.6zM220.4 68.8h3.6v3.6h-3.6zM220.4 72.4h3.6v3.6h-3.6zM220.4 76h3.6v3.6h-3.6zM220.4 79.6h18v3.6h-18zM247.4 58h10.8v3.6h-10.8zM243.8 61.6h3.6v3.6h-3.6zM258.2 61.6h3.6v3.6h-3.6zM243.8 65.2h3.6v3.6h-3.6zM258.2 65.2h3.6v3.6h-3.6zM243.8 68.8h18v3.6h-18zM243.8 72.4h3.6v3.6h-3.6zM258.2 72.4h3.6v3.6h-3.6zM243.8 76h3.6v3.6h-3.6zM258.2 76h3.6v3.6h-3.6zM243.8 79.6h3.6v3.6h-3.6zM258.2 79.6h3.6v3.6h-3.6zM267.2 58h14.4v3.6h-14.4zM267.2 61.6h3.6v3.6h-3.6zM281.6 61.6h3.6v3.6h-3.6zM267.2 65.2h3.6v3.6h-3.6zM281.6 65.2h3.6v3.6h-3.6zM267.2 68.8h14.4v3.6h-14.4zM267.2 72.4h3.6v3.6h-3.6zM281.6 72.4h3.6v3.6h-3.6zM267.2 76h3.6v3.6h-3.6zM281.6 76h3.6v3.6h-3.6zM267.2 79.6h14.4v3.6h-14.4z" fill="#FFFFFF" shape-rendering="crispEdges"/>
+  <text x="80" y="98" fill="#A1A1AA" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.1">WINDOWS SERVER 2012 R2 TRAINING SIM</text>
+
+  <!-- Crisp Modern Description -->
+  <text x="22" y="132" fill="#E4E4E7" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Interactive sysadmin simulator from Ventoy USB &amp; BIOS setup</text>
+  <text x="22" y="153" fill="#A1A1AA" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">through AD forest creation, OU/user provisioning &amp; file shares.</text>
+
+  <!-- Flat Square Tags + Animated Arrow -->
+  <rect x="22" y="176" width="100" height="24" fill="#0D0D0D" stroke="#00FF88" stroke-width="1" shape-rendering="crispEdges"/><text x="72.0" y="192" fill="#00FF88" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="0.8">JAVASCRIPT</text><rect x="130" y="176" width="84" height="24" fill="#0D0D0D" stroke="#3A3A3A" stroke-width="1" shape-rendering="crispEdges"/><text x="172.0" y="192" fill="#FFFFFF" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="0.8">SYSADMIN</text><rect x="222" y="176" width="76" height="24" fill="#0D0D0D" stroke="#3A3A3A" stroke-width="1" shape-rendering="crispEdges"/><text x="260.0" y="192" fill="#FFFFFF" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="0.8">GAME UI</text>
+  <g class="arr">
+    <text x="558" y="192" fill="#FFFFFF" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" text-anchor="end">REPO -&gt;</text>
+  </g>
+</svg>
